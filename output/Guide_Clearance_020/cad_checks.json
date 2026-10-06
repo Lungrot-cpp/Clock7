@@ -1,0 +1,79 @@
+{
+  "modified": [
+    {
+      "name": "HT_Inner_Side_Left",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.89000000000783,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "HT_Inner_Side_Right",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.89000000000428,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "HO_Inner_Side_Left",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999997586,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "HO_Inner_Side_Right",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999999007,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "MT_Inner_Side_Left",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999999184,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "MT_Inner_Side_Right",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999999007,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "MO_Inner_Side_Left",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999999184,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "name": "MO_Inner_Side_Right",
+      "grooves": 7,
+      "groove_height_mm": 4.4,
+      "pair_slot_bottom_distance_mm": 42.4,
+      "removed_mm3": 127.88999999999717,
+      "solid": true,
+      "lumps": 1
+    }
+  ],
+  "unchanged_body_count": 78,
+  "magnet_slots": "unchanged",
+  "source_model": "not modified"
+}

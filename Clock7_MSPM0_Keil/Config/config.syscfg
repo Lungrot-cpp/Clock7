@@ -1,0 +1,155 @@
+/**
+ * These arguments were used when this file was generated. They will be automatically applied on subsequent loads
+ * via the GUI or CLI. Run CLI with '--help' for additional information on how to override these arguments.
+ * @cliArgs --device "MSPM0G351X" --part "Default" --package "LQFP-80(PN)" --product "mspm0_sdk@2.08.00.03"
+ * @v2CliArgs --device "MSPM0G3519" --package "LQFP-80(PN)" --product "mspm0_sdk@2.08.00.03"
+ * @versions {"tool":"1.25.0+4268"}
+ */
+
+
+const GPIO=scripting.addModule("/ti/driverlib/GPIO",{},false);
+const SPI=scripting.addModule("/ti/driverlib/SPI",{},false);
+const SPI1=SPI.addInstance();
+const SYSCTL=scripting.addModule("/ti/driverlib/SYSCTL");
+const divider2       = system.clockTree["HFCLK4MFPCLKDIV"];
+divider2.divideValue = 10;
+
+const divider9       = system.clockTree["UDIV"];
+divider9.divideValue = 2;
+
+const gate7  = system.clockTree["MFCLKGATE"];
+gate7.enable = true;
+
+const gate8  = system.clockTree["MFPCLKGATE"];
+gate8.enable = true;
+
+const multiplier2         = system.clockTree["PLL_QDIV"];
+multiplier2.multiplyValue = 4;
+
+const mux4       = system.clockTree["EXHFMUX"];
+mux4.inputSelect = "EXHFMUX_XTAL";
+
+const mux8       = system.clockTree["HSCLKMUX"];
+mux8.inputSelect = "HSCLKMUX_SYSPLL0";
+
+const mux10       = system.clockTree["MFPCLKMUX"];
+mux10.inputSelect = "MFPCLKMUX_HFCLK";
+
+const mux12       = system.clockTree["SYSPLLMUX"];
+mux12.inputSelect = "zSYSPLLMUX_HFCLK";
+
+const pinFunction4                        = system.clockTree["HFXT"];
+pinFunction4.inputFreq                     = 40;
+pinFunction4.enable                       = true;
+pinFunction4.HFXTStartup                   = 10;
+pinFunction4.peripheral.$assign           = "SYSCTL";
+pinFunction4.peripheral.hfxInPin.$assign  = "PA5";
+pinFunction4.peripheral.hfxOutPin.$assign = "PA6";
+
+const pinFunction6     = system.clockTree["LFXT"];
+pinFunction6.inputFreq = 32.768;
+
+SYSCTL.forceDefaultClkConfig=true;
+SYSCTL.clockTreeEn=true;
+const Board=scripting.addModule("/ti/driverlib/Board",{},false);
+Board.peripheral.$assign="DEBUGSS";
+Board.peripheral.swclkPin.$assign="PA20";
+Board.peripheral.swdioPin.$assign="PA19";
+const g0=GPIO.addInstance();
+g0.$name="OLED";
+g0.associatedPins.create(3);
+g0.associatedPins[0].$name="RES";
+g0.associatedPins[0].pin.$assign="PB23";
+g0.associatedPins[1].$name="DC";
+g0.associatedPins[1].pin.$assign="PC8";
+g0.associatedPins[2].$name="CS";
+g0.associatedPins[2].pin.$assign="PC9";
+const g1=GPIO.addInstance();
+g1.$name="MOTOR";
+g1.associatedPins.create(16);
+g1.associatedPins[0].$name="M0_IN1";
+g1.associatedPins[0].pin.$assign="PC2";
+g1.associatedPins[1].$name="M0_IN2";
+g1.associatedPins[1].pin.$assign="PC3";
+g1.associatedPins[2].$name="M0_IN3";
+g1.associatedPins[2].pin.$assign="PC4";
+g1.associatedPins[3].$name="M0_IN4";
+g1.associatedPins[3].pin.$assign="PC5";
+g1.associatedPins[4].$name="M1_IN1";
+g1.associatedPins[4].pin.$assign="PC0";
+g1.associatedPins[5].$name="M1_IN2";
+g1.associatedPins[5].pin.$assign="PC1";
+g1.associatedPins[6].$name="M1_IN3";
+g1.associatedPins[6].pin.$assign="PA28";
+g1.associatedPins[7].$name="M1_IN4";
+g1.associatedPins[7].pin.$assign="PA31";
+g1.associatedPins[8].$name="M2_IN1";
+g1.associatedPins[8].pin.$assign="PA14";
+g1.associatedPins[9].$name="M2_IN2";
+g1.associatedPins[9].pin.$assign="PA17";
+g1.associatedPins[10].$name="M2_IN3";
+g1.associatedPins[10].pin.$assign="PB26";
+g1.associatedPins[11].$name="M2_IN4";
+g1.associatedPins[11].pin.$assign="PB28";
+g1.associatedPins[12].$name="M3_IN1";
+g1.associatedPins[12].pin.$assign="PB29";
+g1.associatedPins[13].$name="M3_IN2";
+g1.associatedPins[13].pin.$assign="PB30";
+g1.associatedPins[14].$name="M3_IN3";
+g1.associatedPins[14].pin.$assign="PC6";
+g1.associatedPins[15].$name="M3_IN4";
+g1.associatedPins[15].pin.$assign="PC7";
+const g2=GPIO.addInstance();
+g2.$name="VH";
+g2.associatedPins.create(8);
+g2.associatedPins[0].$name="V1";
+g2.associatedPins[0].pin.$assign="PB20";
+g2.associatedPins[0].direction="INPUT";
+g2.associatedPins[0].internalResistor="PULL_UP";
+g2.associatedPins[1].$name="V2";
+g2.associatedPins[1].pin.$assign="PB24";
+g2.associatedPins[1].direction="INPUT";
+g2.associatedPins[1].internalResistor="PULL_UP";
+g2.associatedPins[2].$name="V3";
+g2.associatedPins[2].pin.$assign="PB25";
+g2.associatedPins[2].direction="INPUT";
+g2.associatedPins[2].internalResistor="PULL_UP";
+g2.associatedPins[3].$name="V4";
+g2.associatedPins[3].pin.$assign="PB27";
+g2.associatedPins[3].direction="INPUT";
+g2.associatedPins[3].internalResistor="PULL_UP";
+g2.associatedPins[4].$name="H1";
+g2.associatedPins[4].pin.$assign="PB6";
+g2.associatedPins[5].$name="H2";
+g2.associatedPins[5].pin.$assign="PB7";
+g2.associatedPins[6].$name="H3";
+g2.associatedPins[6].pin.$assign="PB8";
+g2.associatedPins[7].$name="H4";
+g2.associatedPins[7].pin.$assign="PB9";
+const g3=GPIO.addInstance();
+g3.$name="USER";
+g3.associatedPins.create(1);
+g3.associatedPins[0].$name="USER1";
+g3.associatedPins[0].pin.$assign="PB31";
+g3.associatedPins[0].direction="INPUT";
+g3.associatedPins[0].internalResistor="PULL_UP";
+const g4=GPIO.addInstance();
+g4.$name="RTC";
+g4.associatedPins.create(2);
+g4.associatedPins[0].$name="SCL";
+g4.associatedPins[0].pin.$assign="PA1";
+g4.associatedPins[0].direction="INPUT";
+g4.associatedPins[1].$name="SDA";
+g4.associatedPins[1].pin.$assign="PA0";
+g4.associatedPins[1].direction="INPUT";
+SPI1.$name                      = "SPI_0";
+SPI1.targetBitRate              = 20000000;
+SPI1.frameFormat                = "MOTO3";
+SPI1.polarity                   = "1";
+SPI1.direction                  = "PICO";
+SPI1.sclkPinConfig.$name        = "ti_driverlib_gpio_GPIOPinGeneric0";
+SPI1.mosiPinConfig.$name        = "ti_driverlib_gpio_GPIOPinGeneric1";
+SPI1.peripheral.$assign         = "SPI0";
+SPI1.peripheral.sclkPin.$assign = "PB3";
+SPI1.peripheral.mosiPin.$assign = "PB2";
+

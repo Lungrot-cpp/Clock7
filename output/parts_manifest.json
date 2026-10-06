@@ -1,0 +1,1034 @@
+[
+  {
+    "part": "Front_Plate",
+    "quantity": 1,
+    "dimensions_mm": [
+      235.4959,
+      99.4941,
+      18.0
+    ],
+    "volume_mm3": 112211.39536777644,
+    "plate": "01_Front.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Middle_Plate",
+    "quantity": 1,
+    "dimensions_mm": [
+      230.0,
+      94.0,
+      2.0
+    ],
+    "volume_mm3": 36320.58858235742,
+    "plate": "03_Middle.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Floor",
+    "quantity": 1,
+    "dimensions_mm": [
+      230.0,
+      58.0,
+      8.0
+    ],
+    "volume_mm3": 90087.07183608193,
+    "plate": "04_Floor_Ceiling.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Ceiling",
+    "quantity": 1,
+    "dimensions_mm": [
+      230.0,
+      58.0,
+      8.0
+    ],
+    "volume_mm3": 98308.03350696736,
+    "plate": "04_Floor_Ceiling.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Side_Left",
+    "quantity": 1,
+    "dimensions_mm": [
+      78.0,
+      63.0,
+      8.0
+    ],
+    "volume_mm3": 36223.46423240478,
+    "plate": "05_Sides_Knob_Dots.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Side_Right",
+    "quantity": 1,
+    "dimensions_mm": [
+      78.0,
+      63.0,
+      8.0
+    ],
+    "volume_mm3": 33135.856939022575,
+    "plate": "05_Sides_Knob_Dots.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Back",
+    "quantity": 1,
+    "dimensions_mm": [
+      235.4959,
+      99.4941,
+      17.3462
+    ],
+    "volume_mm3": 74131.16018684299,
+    "plate": "02_Back.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Dot_1",
+    "quantity": 1,
+    "dimensions_mm": [
+      10.1498,
+      10.1479,
+      12.75
+    ],
+    "volume_mm3": 1031.6096472286622,
+    "plate": "05_Sides_Knob_Dots.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Dot_2",
+    "quantity": 1,
+    "dimensions_mm": [
+      10.0004,
+      10.0009,
+      12.75
+    ],
+    "volume_mm3": 1001.6509814533216,
+    "plate": "05_Sides_Knob_Dots.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "Encoder_Knob",
+    "quantity": 1,
+    "dimensions_mm": [
+      27.9957,
+      27.9957,
+      12.0
+    ],
+    "volume_mm3": 6560.32994851393,
+    "plate": "05_Sides_Knob_Dots.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Inner_Side_Left",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974098465043,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Inner_Side_Right",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.97408684212,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Inner_Back",
+    "quantity": 1,
+    "dimensions_mm": [
+      46.0,
+      82.0,
+      4.0
+    ],
+    "volume_mm3": 8619.778179330513,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123696484184,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434873,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569254429,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.829372312366,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569207813,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.829372312367,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.1947,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1571.7449280892076,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.682535443488,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935690182864,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123693,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692543028,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123647,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Segment_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123507168908,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Slider_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434936,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HT_Camshaft",
+    "quantity": 1,
+    "dimensions_mm": [
+      40.8944,
+      40.8944,
+      88.3
+    ],
+    "volume_mm3": 17311.20253691611,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "HT_Motor_Pinion",
+    "quantity": 1,
+    "dimensions_mm": [
+      21.5879,
+      21.5879,
+      7.5238
+    ],
+    "volume_mm3": 1454.554995371262,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "HO_Inner_Side_Left",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974098465045,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Inner_Side_Right",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.9740868421,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Inner_Back",
+    "quantity": 1,
+    "dimensions_mm": [
+      46.0,
+      82.0,
+      4.0
+    ],
+    "volume_mm3": 8619.778179330506,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123696484193,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.682535443489,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.59356925443,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123684,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692078126,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123675,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.1947,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1571.7449280892076,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.682535443491,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569018287,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123725,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692543026,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.829372312365,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Segment_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123507168924,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Slider_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.682535443497,
+    "plate": "09_Sliders_HT_HO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "HO_Camshaft",
+    "quantity": 1,
+    "dimensions_mm": [
+      40.8944,
+      40.8944,
+      88.3
+    ],
+    "volume_mm3": 17836.090561426754,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "HO_Motor_Pinion",
+    "quantity": 1,
+    "dimensions_mm": [
+      21.5879,
+      21.5879,
+      7.5238
+    ],
+    "volume_mm3": 1454.5549953712587,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "MT_Inner_Side_Left",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974098465005,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Inner_Side_Right",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974086842076,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Inner_Back",
+    "quantity": 1,
+    "dimensions_mm": [
+      46.0,
+      82.0,
+      4.0
+    ],
+    "volume_mm3": 8619.778179330524,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.212369648418,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434854,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692544306,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123643,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569207813,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123693,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.1947,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1571.7449280892074,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434864,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569018288,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.829372312368,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692543026,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123675,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Segment_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123507168908,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Slider_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434927,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MT_Camshaft",
+    "quantity": 1,
+    "dimensions_mm": [
+      40.8944,
+      40.8944,
+      88.3
+    ],
+    "volume_mm3": 17621.44580815017,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "MT_Motor_Pinion",
+    "quantity": 1,
+    "dimensions_mm": [
+      21.5879,
+      21.5879,
+      7.5238
+    ],
+    "volume_mm3": 1454.5549953712623,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "MO_Inner_Side_Left",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974098464983,
+    "plate": "07_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Inner_Side_Right",
+    "quantity": 1,
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11422.974086842076,
+    "plate": "07_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Inner_Back",
+    "quantity": 1,
+    "dimensions_mm": [
+      46.0,
+      82.0,
+      4.0
+    ],
+    "volume_mm3": 8619.778179330513,
+    "plate": "06_Supports.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123696484173,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_d",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.682535443486,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.593569254431,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_c",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123656,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692078162,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_e",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123675,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.1947,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1571.7449280892067,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_g",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434886,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935690182878,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_b",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.829372312369,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      29.9407,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1616.5935692543055,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_f",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2270.8293723123643,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Segment_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      30.6868,
+      10.0276,
+      8.0
+    ],
+    "volume_mm3": 1637.2123507168903,
+    "plate": "08_Segments.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Slider_a",
+    "quantity": 1,
+    "dimensions_mm": [
+      42.0,
+      47.75,
+      8.0
+    ],
+    "volume_mm3": 2631.6825354434936,
+    "plate": "10_Sliders_MT_MO.3mf",
+    "support_review_required": false
+  },
+  {
+    "part": "MO_Camshaft",
+    "quantity": 1,
+    "dimensions_mm": [
+      40.8944,
+      40.8944,
+      88.3
+    ],
+    "volume_mm3": 17836.090561426696,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  },
+  {
+    "part": "MO_Motor_Pinion",
+    "quantity": 1,
+    "dimensions_mm": [
+      21.5879,
+      21.5879,
+      7.5238
+    ],
+    "volume_mm3": 1454.5549953712616,
+    "plate": "11_Camshafts_Pinions.3mf",
+    "support_review_required": true
+  }
+]

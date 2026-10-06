@@ -1,0 +1,90 @@
+[
+  {
+    "name": "HT_Inner_Side_Left",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096908985499,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "HT_Inner_Side_Right",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096918606341,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "HO_Inner_Side_Left",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096924788952,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "HO_Inner_Side_Right",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096934699386,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "MT_Inner_Side_Left",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096934699406,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "MT_Inner_Side_Right",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096914169953,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "MO_Inner_Side_Left",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096914169948,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  },
+  {
+    "name": "MO_Inner_Side_Right",
+    "dimensions_mm": [
+      82.0,
+      47.0,
+      6.0
+    ],
+    "volume_mm3": 11116.096914169953,
+    "closed_manifold_edges": true,
+    "consistent_winding": true
+  }
+]

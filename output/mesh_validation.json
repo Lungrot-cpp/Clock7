@@ -1,0 +1,2254 @@
+{
+  "meshes": [
+    {
+      "id": "Front_Plate",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Front_Plate.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 112211.39536777644,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 8.075262089698429e-05,
+      "dimensions_mm": [
+        235.495929,
+        18.0,
+        99.49413200000001
+      ],
+      "triangles": 12176
+    },
+    {
+      "id": "Middle_Plate",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Middle_Plate.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 36320.58858235742,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.846442401324116e-05,
+      "dimensions_mm": [
+        230.0,
+        2.0,
+        94.0
+      ],
+      "triangles": 9724
+    },
+    {
+      "id": "Floor",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Floor.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 90087.07183608193,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.6686307603142077e-05,
+      "dimensions_mm": [
+        230.0,
+        58.0,
+        8.0
+      ],
+      "triangles": 6232
+    },
+    {
+      "id": "Ceiling",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Ceiling.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 98308.03350696736,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.263930071645257e-05,
+      "dimensions_mm": [
+        230.0,
+        58.0,
+        8.0
+      ],
+      "triangles": 3496
+    },
+    {
+      "id": "Side_Left",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Side_Left.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 36223.46423240478,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0950899921279244e-06,
+      "dimensions_mm": [
+        8.0,
+        63.0,
+        78.0
+      ],
+      "triangles": 644
+    },
+    {
+      "id": "Side_Right",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Side_Right.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 33135.856939022575,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.1380239833140194e-05,
+      "dimensions_mm": [
+        8.0,
+        63.0,
+        78.0
+      ],
+      "triangles": 956
+    },
+    {
+      "id": "Back",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Back.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 74131.16018684299,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.959957232291672e-06,
+      "dimensions_mm": [
+        235.495929,
+        17.346164,
+        99.49413200000001
+      ],
+      "triangles": 4570
+    },
+    {
+      "id": "Dot_1",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Dot_1.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1031.6096472286622,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.00025061244511524473,
+      "dimensions_mm": [
+        10.149808000000007,
+        12.75,
+        10.147891999999999
+      ],
+      "triangles": 1292
+    },
+    {
+      "id": "Dot_2",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Dot_2.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1001.6509814533216,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.00025371718122901447,
+      "dimensions_mm": [
+        10.00039199999999,
+        12.75,
+        10.000864000000004
+      ],
+      "triangles": 1284
+    },
+    {
+      "id": "Encoder_Knob",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/Encoder_Knob.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 6560.32994851393,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 3.7331703052399e-05,
+      "dimensions_mm": [
+        12.0,
+        27.995664000000005,
+        27.995666
+      ],
+      "triangles": 2260
+    },
+    {
+      "id": "HT_Inner_Side_Left",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Inner_Side_Left.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974098465043,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.2923936819364192e-06,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "HT_Inner_Side_Right",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Inner_Side_Right.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.97408684212,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.2905339458906623e-06,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "HT_Inner_Back",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Inner_Back.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 8619.778179330513,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0001226175375291219,
+      "dimensions_mm": [
+        46.0,
+        4.0,
+        82.0
+      ],
+      "triangles": 2420
+    },
+    {
+      "id": "HT_Segment_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123696484184,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.091197696280474e-05,
+      "dimensions_mm": [
+        30.686791999999997,
+        8.0,
+        10.027573
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "HT_Slider_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434873,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.752543569509563e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HT_Segment_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569254429,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.066393986282842e-05,
+      "dimensions_mm": [
+        10.027575999999996,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "HT_Slider_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.829372312366,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.84688186014082e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HT_Segment_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569207813,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.051956079317716e-05,
+      "dimensions_mm": [
+        10.027573,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "HT_Slider_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.829372312367,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.846004695868248e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HT_Segment_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1571.7449280892076,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 8.369105436520461e-05,
+      "dimensions_mm": [
+        29.194704,
+        8.0,
+        10.027575999999996
+      ],
+      "triangles": 4456
+    },
+    {
+      "id": "HT_Slider_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.682535443488,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.752483092082291e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HT_Segment_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935690182864,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.07609862886096e-05,
+      "dimensions_mm": [
+        10.027575999999996,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "HT_Slider_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123693,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.846881861242217e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HT_Segment_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692543028,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.034709070604387e-05,
+      "dimensions_mm": [
+        10.027573,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "HT_Slider_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123647,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.84600469456659e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HT_Segment_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Segment_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123507168908,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0796205397103885e-05,
+      "dimensions_mm": [
+        30.686791999999997,
+        8.0,
+        10.027568000000002
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "HT_Slider_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Slider_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434936,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.7525435674187e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HT_Camshaft",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Camshaft.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 17311.20253691611,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0007373987258922198,
+      "dimensions_mm": [
+        40.894425,
+        40.894426,
+        88.3
+      ],
+      "triangles": 25100
+    },
+    {
+      "id": "HT_Motor_Pinion",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HT_Motor_Pinion.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1454.554995371262,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.00020268827460292142,
+      "dimensions_mm": [
+        21.587936,
+        7.523787999999996,
+        21.587935
+      ],
+      "triangles": 25724
+    },
+    {
+      "id": "HO_Inner_Side_Left",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Inner_Side_Left.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974098465045,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.291010188708171e-06,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "HO_Inner_Side_Right",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Inner_Side_Right.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.9740868421,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.289125107136699e-06,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "HO_Inner_Back",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Inner_Back.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 8619.778179330506,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0001226257930000232,
+      "dimensions_mm": [
+        46.0,
+        4.0,
+        82.0
+      ],
+      "triangles": 2420
+    },
+    {
+      "id": "HO_Segment_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123696484193,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.093609170084314e-05,
+      "dimensions_mm": [
+        30.68678399999999,
+        8.0,
+        10.027573
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "HO_Slider_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.682535443489,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.75099022135659e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HO_Segment_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.59356925443,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0456627128317225e-05,
+      "dimensions_mm": [
+        10.027568000000002,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "HO_Slider_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123684,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.847219566839674e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HO_Segment_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692078126,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0668707236649963e-05,
+      "dimensions_mm": [
+        10.027572,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "HO_Slider_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123675,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.847214822453124e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HO_Segment_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1571.7449280892076,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 8.372698445399989e-05,
+      "dimensions_mm": [
+        29.194704,
+        8.0,
+        10.027575999999996
+      ],
+      "triangles": 4456
+    },
+    {
+      "id": "HO_Slider_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.682535443491,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.750929740715287e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HO_Segment_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569018287,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0578710669929936e-05,
+      "dimensions_mm": [
+        10.027568000000002,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "HO_Slider_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123725,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.847219567039916e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HO_Segment_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692543026,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0480642545661545e-05,
+      "dimensions_mm": [
+        10.027572,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "HO_Slider_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.829372312365,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.847214821612057e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "HO_Segment_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Segment_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123507168924,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.082148126313746e-05,
+      "dimensions_mm": [
+        30.68678399999999,
+        8.0,
+        10.027568000000002
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "HO_Slider_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Slider_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.682535443497,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.750990220095147e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "HO_Camshaft",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Camshaft.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 17836.090561426754,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0007303730872937506,
+      "dimensions_mm": [
+        40.894428,
+        40.894426,
+        88.3
+      ],
+      "triangles": 24992
+    },
+    {
+      "id": "HO_Motor_Pinion",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/HO_Motor_Pinion.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1454.5549953712587,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.00020266074792678007,
+      "dimensions_mm": [
+        21.587936000000013,
+        7.523787999999996,
+        21.587935
+      ],
+      "triangles": 25724
+    },
+    {
+      "id": "MT_Inner_Side_Left",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Inner_Side_Left.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974098465005,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 1.2901426152623566e-06,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "MT_Inner_Side_Right",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Inner_Side_Right.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974086842076,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 4.570242932417335e-07,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "MT_Inner_Back",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Inner_Back.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 8619.778179330524,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.00012260792179180332,
+      "dimensions_mm": [
+        46.0,
+        4.0,
+        82.0
+      ],
+      "triangles": 2420
+    },
+    {
+      "id": "MT_Segment_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.212369648418,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.108088382107456e-05,
+      "dimensions_mm": [
+        30.686791999999997,
+        8.0,
+        10.027573
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "MT_Slider_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434854,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.773475459625156e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MT_Segment_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692544306,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.134770402370314e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "MT_Slider_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123643,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849876445677996e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MT_Segment_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569207813,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.086711579020787e-05,
+      "dimensions_mm": [
+        10.027575999999996,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "MT_Slider_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123693,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849938198660293e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MT_Segment_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1571.7449280892074,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 8.382687080140849e-05,
+      "dimensions_mm": [
+        29.194695999999993,
+        8.0,
+        10.027575999999996
+      ],
+      "triangles": 4456
+    },
+    {
+      "id": "MT_Slider_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434864,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.773414985204555e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MT_Segment_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569018288,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.144549537222522e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "MT_Slider_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.829372312368,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849876453507996e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MT_Segment_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692543026,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.068396207508448e-05,
+      "dimensions_mm": [
+        10.027575999999996,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "MT_Slider_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123675,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849938204047188e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MT_Segment_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Segment_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123507168908,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.0985454119326656e-05,
+      "dimensions_mm": [
+        30.686791999999997,
+        8.0,
+        10.027568000000002
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "MT_Slider_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Slider_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434927,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.773475456687582e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MT_Camshaft",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Camshaft.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 17621.44580815017,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0007509663435748067,
+      "dimensions_mm": [
+        40.894431999999995,
+        40.894426,
+        88.3
+      ],
+      "triangles": 24552
+    },
+    {
+      "id": "MT_Motor_Pinion",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MT_Motor_Pinion.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1454.5549953712623,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.000202618451537438,
+      "dimensions_mm": [
+        21.587936000000013,
+        7.523787999999996,
+        21.587935
+      ],
+      "triangles": 25724
+    },
+    {
+      "id": "MO_Inner_Side_Left",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Inner_Side_Left.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974098464983,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 4.5804181113147147e-07,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "MO_Inner_Side_Right",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Inner_Side_Right.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 11422.974086842076,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 4.570242965857644e-07,
+      "dimensions_mm": [
+        6.0,
+        47.0,
+        82.0
+      ],
+      "triangles": 630
+    },
+    {
+      "id": "MO_Inner_Back",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Inner_Back.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 8619.778179330513,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0001226075135293838,
+      "dimensions_mm": [
+        46.0,
+        4.0,
+        82.0
+      ],
+      "triangles": 2420
+    },
+    {
+      "id": "MO_Segment_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123696484173,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.111480932021828e-05,
+      "dimensions_mm": [
+        30.68678399999999,
+        8.0,
+        10.027573
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "MO_Slider_d",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_d.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.682535443486,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.773304061831769e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MO_Segment_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.593569254431,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.134770413748887e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "MO_Slider_c",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_c.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123656,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849677810386983e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MO_Segment_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692078162,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.135979202946524e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940747
+      ],
+      "triangles": 4468
+    },
+    {
+      "id": "MO_Slider_e",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_e.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123675,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849677813510971e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MO_Segment_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1571.7449280892067,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 8.388148475932074e-05,
+      "dimensions_mm": [
+        29.194687999999985,
+        8.0,
+        10.027575999999996
+      ],
+      "triangles": 4456
+    },
+    {
+      "id": "MO_Slider_g",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_g.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434886,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.77324357840843e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MO_Segment_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935690182878,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.144549549234022e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "MO_Slider_b",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_b.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.829372312369,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.84967781477258e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MO_Segment_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1616.5935692543055,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.11970192795302e-05,
+      "dimensions_mm": [
+        10.02758399999999,
+        8.0,
+        29.940743999999995
+      ],
+      "triangles": 4466
+    },
+    {
+      "id": "MO_Slider_f",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_f.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2270.8293723123643,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.849677808564657e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1024
+    },
+    {
+      "id": "MO_Segment_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Segment_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1637.2123507168903,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 6.099938003415674e-05,
+      "dimensions_mm": [
+        30.68678399999999,
+        8.0,
+        10.027568000000002
+      ],
+      "triangles": 4446
+    },
+    {
+      "id": "MO_Slider_a",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Slider_a.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 2631.6825354434936,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 7.773304054073153e-05,
+      "dimensions_mm": [
+        42.0,
+        47.75,
+        8.0
+      ],
+      "triangles": 1028
+    },
+    {
+      "id": "MO_Camshaft",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Camshaft.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 17836.090561426696,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0007303999093725835,
+      "dimensions_mm": [
+        40.894431999999995,
+        40.894426,
+        88.3
+      ],
+      "triangles": 24992
+    },
+    {
+      "id": "MO_Motor_Pinion",
+      "file": "C:/Users/Lungrot/Downloads/Clock7-main/.codex_qa/final_meshes/MO_Motor_Pinion.3mf",
+      "solid": true,
+      "lumps": 1,
+      "volume_mm3": 1454.5549953712616,
+      "closed": true,
+      "consistent_winding": true,
+      "zero_area_faces": 0,
+      "finite": true,
+      "volume_error": 0.0002026184513368816,
+      "dimensions_mm": [
+        21.587936000000013,
+        7.523787999999996,
+        21.587935
+      ],
+      "triangles": 25724
+    }
+  ],
+  "cam_logic": [
+    {
+      "group": "HT",
+      "segment": "d",
+      "actual_contact_mm": [
+        15.4957829999992,
+        9.749999846334891,
+        15.495782559413815,
+        15.495779999999204,
+        9.749999846334891,
+        15.495782559413815
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.00422000000079592
+    },
+    {
+      "group": "HT",
+      "segment": "c",
+      "actual_contact_mm": [
+        15.495782999999367,
+        15.495782809413551,
+        9.749999846334891,
+        15.495779999999018,
+        15.495781559412356,
+        9.749999846334891
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75
+      ],
+      "max_error_mm": 0.004220000000982438
+    },
+    {
+      "group": "HT",
+      "segment": "e",
+      "actual_contact_mm": [
+        15.495782999999513,
+        9.749999846334891,
+        15.495782559414735,
+        15.495779999998812,
+        9.749999846334891,
+        15.49578255941407
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.004220000001188495
+    },
+    {
+      "group": "HT",
+      "segment": "g",
+      "actual_contact_mm": [
+        9.744931984538455,
+        9.744932699818484,
+        15.495782559413815,
+        9.744931984538457,
+        9.744931964989311,
+        15.495782559413815
+      ],
+      "expected_contact_mm": [
+        9.75,
+        9.75,
+        15.5,
+        9.75,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.005068035010689087
+    },
+    {
+      "group": "HT",
+      "segment": "b",
+      "actual_contact_mm": [
+        15.496344631144472,
+        15.496344432999855,
+        15.496344433226879,
+        15.496345630918745,
+        15.49634461877089,
+        15.496344618545375
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.0036555670001447993
+    },
+    {
+      "group": "HT",
+      "segment": "f",
+      "actual_contact_mm": [
+        15.495782999998337,
+        9.744931704568835,
+        9.74493069705973,
+        15.495779999999755,
+        9.744932423455463,
+        9.744933432637508
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        9.75,
+        15.5,
+        9.75,
+        9.75
+      ],
+      "max_error_mm": 0.005069302940270859
+    },
+    {
+      "group": "HT",
+      "segment": "a",
+      "actual_contact_mm": [
+        15.4957829999992,
+        9.749999846334891,
+        15.495782559413815,
+        15.495779999999204,
+        9.749999846334891,
+        15.495782559413815
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.00422000000079592
+    },
+    {
+      "group": "HO",
+      "segment": "d",
+      "actual_contact_mm": [
+        15.495374600807459,
+        9.748617067268132,
+        15.495458453939634,
+        15.495458453939635,
+        9.748616258251708,
+        15.495461242303659,
+        15.495461480507517,
+        9.748620443230312,
+        15.495373329340378,
+        15.494839274842503
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.0051607251574967705
+    },
+    {
+      "group": "HO",
+      "segment": "c",
+      "actual_contact_mm": [
+        15.495053835660354,
+        15.495307783083867,
+        9.74861663900688,
+        15.495304836266929,
+        15.49505144025507,
+        15.494876363504192,
+        15.49476931660704,
+        15.494739390254209,
+        15.494768856332044,
+        15.494878996820301
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005260609745791456
+    },
+    {
+      "group": "HO",
+      "segment": "e",
+      "actual_contact_mm": [
+        15.499715999999996,
+        9.748617067266304,
+        15.499711253600376,
+        9.74674928742695,
+        9.750003532173746,
+        9.74674966396582,
+        15.499716614990204,
+        9.748620443230054,
+        15.499718862054486,
+        9.748621769551155
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        9.75,
+        9.75,
+        9.75,
+        15.5,
+        9.75,
+        15.5,
+        9.75
+      ],
+      "max_error_mm": 0.0032507125730507624
+    },
+    {
+      "group": "HO",
+      "segment": "g",
+      "actual_contact_mm": [
+        9.74717503370182,
+        9.74717304092687,
+        15.495327151792864,
+        15.49490654506979,
+        15.49476972537286,
+        15.494909357944085,
+        15.495331077981337,
+        9.748620443230312,
+        15.495458932149662,
+        15.495458885724712
+      ],
+      "expected_contact_mm": [
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005230274627139764
+    },
+    {
+      "group": "HO",
+      "segment": "b",
+      "actual_contact_mm": [
+        15.494750703998408,
+        15.4947495738504,
+        15.494841611834827,
+        15.49503412258225,
+        15.495309440083899,
+        9.747173862465633,
+        9.747177269089336,
+        15.49531475344581,
+        15.495030559889084,
+        15.494843267652183
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005250426149599363
+    },
+    {
+      "group": "HO",
+      "segment": "f",
+      "actual_contact_mm": [
+        15.495374601759522,
+        9.746746449127745,
+        9.750000488653383,
+        9.746748149709061,
+        15.495375703922376,
+        15.494839999999812,
+        15.49537570582891,
+        9.748620443230791,
+        15.495373328389517,
+        15.49483927484173
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005160725158269486
+    },
+    {
+      "group": "HO",
+      "segment": "a",
+      "actual_contact_mm": [
+        15.495321063204903,
+        9.748617067268132,
+        15.495458453939634,
+        15.495458453939635,
+        9.748616258251708,
+        15.495322120347764,
+        15.494958902626841,
+        15.494775237537624,
+        15.494775237537624,
+        15.494957603318106
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.00522476246237602
+    },
+    {
+      "group": "MT",
+      "segment": "d",
+      "actual_contact_mm": [
+        15.498585093101713,
+        9.750003310435769,
+        15.498588745855816,
+        15.498583264530282,
+        9.750003310435769,
+        15.498588723691185
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.001416735469717878
+    },
+    {
+      "group": "MT",
+      "segment": "c",
+      "actual_contact_mm": [
+        15.494793437477615,
+        15.499732179270248,
+        9.750003310435769,
+        15.499735700709167,
+        15.494787570665244,
+        15.50000498033924
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005212429334756408
+    },
+    {
+      "group": "MT",
+      "segment": "e",
+      "actual_contact_mm": [
+        15.495781999999961,
+        9.750003310435769,
+        15.49577736326268,
+        9.744998691362156,
+        9.744878657644925,
+        9.7449960423995
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        9.75,
+        9.75,
+        9.75
+      ],
+      "max_error_mm": 0.005121342355074887
+    },
+    {
+      "group": "MT",
+      "segment": "g",
+      "actual_contact_mm": [
+        9.744931918531918,
+        9.744935438726607,
+        15.499269430105773,
+        15.495762267891019,
+        15.49576675013227,
+        15.499255841647134
+      ],
+      "expected_contact_mm": [
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005068081468081687
+    },
+    {
+      "group": "MT",
+      "segment": "b",
+      "actual_contact_mm": [
+        15.499732700709165,
+        15.494787333940783,
+        15.50000498033924,
+        15.494793367639646,
+        15.499731667666145,
+        9.750003310435769
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        9.75
+      ],
+      "max_error_mm": 0.005212666059216886
+    },
+    {
+      "group": "MT",
+      "segment": "f",
+      "actual_contact_mm": [
+        15.499777796636861,
+        9.744996041937695,
+        9.744878657646812,
+        9.744998629294368,
+        15.4997779719869,
+        15.494769189097045
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        9.75,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.00523081090295463
+    },
+    {
+      "group": "MT",
+      "segment": "a",
+      "actual_contact_mm": [
+        15.498585093101713,
+        9.750003310435769,
+        15.498588745855816,
+        15.498583264530282,
+        9.750003310435769,
+        15.498588723691185
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5
+      ],
+      "max_error_mm": 0.001416735469717878
+    },
+    {
+      "group": "MO",
+      "segment": "d",
+      "actual_contact_mm": [
+        15.495374600807459,
+        9.748619418410579,
+        15.495455947480483,
+        15.495455947480483,
+        9.748618609393395,
+        15.495461242303659,
+        15.495463008422151,
+        9.748620443230312,
+        15.495370726545104,
+        15.494839274842494
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005160725157505652
+    },
+    {
+      "group": "MO",
+      "segment": "c",
+      "actual_contact_mm": [
+        15.495053848815381,
+        15.495307783083861,
+        9.74862044323017,
+        15.495304402924596,
+        15.495057315671456,
+        15.494876387109244,
+        15.494771470585654,
+        15.494735586025866,
+        15.494772336151577,
+        15.494875084811904
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005264413974133575
+    },
+    {
+      "group": "MO",
+      "segment": "e",
+      "actual_contact_mm": [
+        15.499715999999996,
+        9.748619418411648,
+        15.499715057821286,
+        9.746749287426958,
+        9.749998829892448,
+        9.746749814203076,
+        15.499718966122465,
+        9.748620443230054,
+        15.49971505783429,
+        9.748619418409511
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        9.75,
+        9.75,
+        9.75,
+        15.5,
+        9.75,
+        15.5,
+        9.75
+      ],
+      "max_error_mm": 0.0032507125730418807
+    },
+    {
+      "group": "MO",
+      "segment": "g",
+      "actual_contact_mm": [
+        9.74717503370182,
+        9.747169317224248,
+        15.49532715179287,
+        15.494914145820633,
+        15.49477207651498,
+        15.494909322676186,
+        15.495331077981337,
+        9.748620443230312,
+        15.495456330361023,
+        15.495457323567022
+      ],
+      "expected_contact_mm": [
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005227923485019659
+    },
+    {
+      "group": "MO",
+      "segment": "b",
+      "actual_contact_mm": [
+        15.494750703998408,
+        15.494749305903515,
+        15.494838353136355,
+        15.495036082901859,
+        15.495309440083895,
+        9.747174033693291,
+        9.747168704592092,
+        15.495311918112295,
+        15.49503338032378,
+        15.494840587835661
+      ],
+      "expected_contact_mm": [
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.0052506940964853754
+    },
+    {
+      "group": "MO",
+      "segment": "f",
+      "actual_contact_mm": [
+        15.495374601759522,
+        9.746745835035703,
+        9.749992880199358,
+        9.74674713271372,
+        15.495377234367556,
+        15.494839999999812,
+        15.495377236264833,
+        9.748620443230777,
+        15.495370725607348,
+        15.494839274829186
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        9.75,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005160725170814118
+    },
+    {
+      "group": "MO",
+      "segment": "a",
+      "actual_contact_mm": [
+        15.49532108914739,
+        9.748619418410579,
+        15.495455947480483,
+        15.495455947480483,
+        9.748618609393395,
+        15.49532214629025,
+        15.494957071323897,
+        15.494772408096116,
+        15.494772408096114,
+        15.49495577201611
+      ],
+      "expected_contact_mm": [
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        9.75,
+        15.5,
+        15.5,
+        15.5,
+        15.5,
+        15.5
+      ],
+      "max_error_mm": 0.005227591903885553
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+PASS: 23048 digit-position assertions; 2 x 48h sequences, midnight, startup lock, stop, jog, direction, idle release, ppm, config bounds.
